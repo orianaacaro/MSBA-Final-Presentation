@@ -25,6 +25,13 @@ This project extends our previous MSBA 502 analysis by examining the relationshi
 - [RosterResource](https://www.fangraphs.com/roster-resource) — Player salaries and contract classifications.
 - [The Baseball Cube](https://www.thebaseballcube.com/) — Team payroll and regular-season results.
 
+- ## References
+
+- MLB.com (2026). [Breaking down team payroll disparity in MLB](https://www.mlb.com/news/mlb-payroll-disparity).
+- [FanGraphs](https://www.fangraphs.com/) — Player performance and WAR.
+- [RosterResource](https://www.fangraphs.com/roster-resource) — Player salaries and contract classifications.
+- [The Baseball Cube](https://www.thebaseballcube.com/) — MLB payroll and team wins.
+
 ## Methodology
 
 Data cleaning, player matching, exploratory data analysis, correlation analysis, regression modeling, and payroll efficiency benchmarking.
